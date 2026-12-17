@@ -40,19 +40,19 @@ The application integrates C# Windows Forms with SQL Server to provide persisten
 ## Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](01_Dashboard.png)
+![Dashboard](01_Dashboard.png.png)
 
 ### 2. Ticket Management
-![Ticket Management](02_Ticket_Management.png)
+![Ticket Management](02_Ticket_Management.png.png)
 
 ### 3. Add New Ticket
-![Add New Ticket](03_Add_New_Ticket.png)
+![Add New Ticket](03_Add_New_Ticket.png.png)
 
 ### 4. Technician Overview
-![Technician Overview](04_Technicians.png)
+![Technician Overview](04_Technicians.png.png)
 
 ### 5. Reports and Analytics
-![Reports and Analytics](05_Reports_and_Analytics.png)
+![Reports and Analytics](05_Reports_and_Analytics.png.png)
 
 
 ## Project Status
